@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caio Lemos | Nutricionista esportivo em Volta Redonda (RJ) e online</title>
+  <meta name="description" content="Nutrição esportiva para corrida, ciclismo, natação, triathlon e musculação. Consulta presencial em Volta Redonda (RJ) ou online, bioimpedância e acompanhamento por temporada.">
+  <meta name="theme-color" content="#0A1024">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Caio Lemos | Nutrição esportiva">
+  <meta property="og:description" content="Plano alimentar feito em cima da sua planilha de treino. Presencial em Volta Redonda (RJ) ou online.">
+  <meta property="og:image" content="img/og.jpg">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <script>
+    (function (d) {
+      var c = d.documentElement.classList;
+      c.add('js');
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) { c.add('calmo'); return; }
+      var viu = false;
+      try { viu = sessionStorage.getItem('largada') === '1'; } catch (e) {}
+      if (!viu) {
+        c.add('abrindo');
+        // Se o JavaScript não subir, a abertura não pode prender a página.
+        setTimeout(function () { if (!window.__largadaOk) c.remove('abrindo'); }, 4000);
+      }
+    })(document);
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MedicalBusiness",
+    "name": "Caio Lemos Nutrição Esportiva",
+    "description": "Consultório de nutrição esportiva com atendimento presencial e online, bioimpedância e acompanhamento por temporada de treino.",
+    "telephone": "+55-00-00000-0000",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Rua Cento e Cinquenta e Quatro, 68, Laranjal",
+      "addressLocality": "Volta Redonda",
+      "addressRegion": "RJ",
+      "addressCountry": "BR"
+    },
+    "openingHoursSpecification": [
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"], "opens": "07:00", "closes": "19:00" },
+      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "08:00", "closes": "12:00" }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <div id="raiz"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
